@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T12:47:02+00:00",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T11:57:38+00:00",
   "chains": [
     {
       "code": "bakmaz",
       "displayName": "Bakmaz",
-      "productCount": 26654,
+      "productCount": 26655,
       "storeCount": 106,
       "cities": [
         "Benkovac",
@@ -68,7 +68,7 @@
     {
       "code": "bipa",
       "displayName": "Bipa",
-      "productCount": 25287,
+      "productCount": 25291,
       "storeCount": 153,
       "cities": [
         "Beli Manastir",
@@ -161,7 +161,7 @@
     {
       "code": "boskovic",
       "displayName": "Boskovic",
-      "productCount": 30129,
+      "productCount": 30137,
       "storeCount": 145,
       "cities": [
         "Andrijaševci",
@@ -260,8 +260,8 @@
     {
       "code": "boso",
       "displayName": "Boso",
-      "productCount": 12584,
-      "storeCount": 285,
+      "productCount": 12578,
+      "storeCount": 286,
       "cities": [
         "Aljmaš",
         "Andrijaševci",
@@ -414,6 +414,7 @@
         "Vođinci",
         "Vrbanja",
         "Vrbica",
+        "Vrbova",
         "Vrpolje",
         "Vuka",
         "Vukojevci",
@@ -450,7 +451,7 @@
     {
       "code": "bure",
       "displayName": "Bure",
-      "productCount": 15946,
+      "productCount": 15957,
       "storeCount": 3,
       "cities": [
         "Biograd na Moru",
@@ -492,28 +493,15 @@
     {
       "code": "dm",
       "displayName": "dm",
-      "productCount": 21873,
+      "productCount": 21881,
       "storeCount": 1,
       "cities": [],
       "file": "dm.json"
     },
     {
-      "code": "dukat",
-      "displayName": "Dukat",
-      "productCount": 417,
-      "storeCount": 6,
-      "cities": [
-        "Bjelovar",
-        "Osijek",
-        "Slavonski Brod",
-        "Zagreb"
-      ],
-      "file": "dukat.json"
-    },
-    {
       "code": "eurospin",
       "displayName": "Eurospin",
-      "productCount": 4099,
+      "productCount": 4082,
       "storeCount": 45,
       "cities": [
         "Beli Manastir",
@@ -561,13 +549,12 @@
     {
       "code": "gavranovic",
       "displayName": "Gavranovic",
-      "productCount": 16016,
-      "storeCount": 179,
+      "productCount": 15369,
+      "storeCount": 136,
       "cities": [
         "Bakar",
         "Bosiljevo",
         "Brdovec",
-        "Bregana",
         "Bribir",
         "Brinje",
         "Brod Moravice",
@@ -581,11 +568,9 @@
         "Drežnica",
         "Dubravica",
         "Duga Resa",
-        "Generalski Stol",
         "Glina",
         "Gomirje",
         "Gvozd",
-        "Hreljin",
         "Hrvatska Kostajnica",
         "Jadranovo",
         "Jasenak",
@@ -597,16 +582,12 @@
         "Korenica",
         "Kraljevec na Sutli",
         "Kraljevica",
-        "Krapinske Toplice",
-        "Križpolje",
         "Krnjak",
         "Kupljenovo",
         "Lokve",
-        "Luka",
         "Lukovdol",
         "Mahićno",
         "Moravice",
-        "Netretić",
         "Novi Vinodolski",
         "Ogulin",
         "Ozalj",
@@ -619,10 +600,8 @@
         "Radoboj",
         "Rakovica",
         "Ravna Gora",
-        "Rečica",
         "Saborsko",
         "Senj",
-        "Sesvete",
         "Sesvetski Kraljevec",
         "Severin na Kupi",
         "Sirač",
@@ -630,16 +609,12 @@
         "Slunj",
         "Topusko",
         "Tounj",
-        "Tušilović",
         "Vir",
         "Vojnić",
         "Vrata",
         "Vrbovsko",
         "Zagreb",
-        "Zaprešić",
-        "Zvečaj",
-        "Šenkovec",
-        "Žakanje"
+        "Zaprešić"
       ],
       "file": "gavranovic.json"
     },
@@ -989,8 +964,8 @@
     {
       "code": "kaufland",
       "displayName": "Kaufland",
-      "productCount": 37387,
-      "storeCount": 54,
+      "productCount": 37560,
+      "storeCount": 53,
       "cities": [
         "Biograd na Moru",
         "Bjelovar",
@@ -1010,7 +985,6 @@
         "Rijeka",
         "Rovinj",
         "Samobor",
-        "Sesvete",
         "Sinj",
         "Sisak",
         "Slavonski Brod",
@@ -1037,7 +1011,7 @@
     {
       "code": "konzum",
       "displayName": "Konzum",
-      "productCount": 49738,
+      "productCount": 49735,
       "storeCount": 570,
       "cities": [
         "Antunovac",
@@ -1330,9 +1304,44 @@
       "file": "konzum.json"
     },
     {
+      "code": "ktc",
+      "displayName": "KTC",
+      "productCount": 47119,
+      "storeCount": 35,
+      "cities": [
+        "Bjelovar",
+        "Daruvar",
+        "Dugo Selo",
+        "Grubišno Polje",
+        "Ivanec",
+        "Karlovac",
+        "Koprivnica",
+        "Krapina",
+        "Križevci",
+        "Kutina",
+        "Mursko Središće",
+        "Pakrac",
+        "Petrinja",
+        "Pitomača",
+        "Požega",
+        "Prelog",
+        "Sisak",
+        "Slatina",
+        "Varaždin",
+        "Velika Gorica",
+        "Virovitica",
+        "Vrbovec",
+        "Zabok",
+        "Čakovec",
+        "Čazma",
+        "Đurđevac"
+      ],
+      "file": "ktc.json"
+    },
+    {
       "code": "lidl",
       "displayName": "Lidl",
-      "productCount": 13720,
+      "productCount": 13661,
       "storeCount": 118,
       "cities": [
         "Beli Manastir",
@@ -1425,22 +1434,28 @@
     {
       "code": "lorenco",
       "displayName": "Lorenco",
-      "productCount": 15097,
-      "storeCount": 2,
+      "productCount": 23429,
+      "storeCount": 3,
       "cities": [
-        "Kolan"
+        "Kolan",
+        "Povljana"
       ],
       "file": "lorenco.json"
     },
     {
       "code": "metro",
       "displayName": "Metro",
-      "productCount": 19343,
-      "storeCount": 5,
+      "productCount": 19756,
+      "storeCount": 10,
       "cities": [
+        "Dubrovnik",
+        "Kaštel Sućurac",
+        "Osijek",
+        "Poreč",
         "Pula",
         "Sesvete",
         "Varaždin",
+        "Zadar",
         "Zagreb",
         "Čavle"
       ],
@@ -1449,7 +1464,7 @@
     {
       "code": "mueller",
       "displayName": "Mueller",
-      "productCount": 135023,
+      "productCount": 135323,
       "storeCount": 95,
       "cities": [],
       "file": "mueller.json"
@@ -1457,8 +1472,8 @@
     {
       "code": "ntl",
       "displayName": "NTL",
-      "productCount": 17953,
-      "storeCount": 309,
+      "productCount": 17576,
+      "storeCount": 288,
       "cities": [
         "Aljmaš",
         "Antunovac",
@@ -1479,32 +1494,25 @@
         "Crnac",
         "Dalj",
         "Darda",
-        "Dekanovec",
         "Donja Dubrava",
         "Donja Motičina",
         "Donji Andrijevci",
-        "Donji Kraljevec",
         "Donji Martijanec",
         "Donji Miholjac",
-        "Drnje",
         "Duboševica",
         "Duga Resa",
         "Erdut",
         "Ernestinovo",
         "Garčin",
         "Gat",
-        "Goričan",
         "Gorjani",
-        "Ivanec",
         "Jagodnjak",
         "Josipovac",
         "Kneževi Vinogradi",
-        "Kotoriba",
         "Koška",
         "Krapina",
         "Kutjevo",
         "Laslovo",
-        "Legrad",
         "Lepoglava",
         "Ludbreg",
         "Lug",
@@ -1524,7 +1532,6 @@
         "Orahovica",
         "Orehovica",
         "Osijek",
-        "Peteranec",
         "Petlovac",
         "Petrijevci",
         "Piškorevci",
@@ -1576,7 +1583,6 @@
         "Čepin",
         "Črnkovci",
         "Đakovo",
-        "Đelekovec",
         "Đulovac",
         "Đurđenovac"
       ],
@@ -1585,7 +1591,7 @@
     {
       "code": "petcentar",
       "displayName": "Petcentar",
-      "productCount": 17319,
+      "productCount": 17332,
       "storeCount": 28,
       "cities": [
         "Bjelovar",
@@ -1609,7 +1615,7 @@
       "code": "pivac",
       "displayName": "Pivac",
       "productCount": 9369,
-      "storeCount": 191,
+      "storeCount": 190,
       "cities": [
         "Bedekovčina",
         "Bednja",
@@ -1780,7 +1786,7 @@
     {
       "code": "plodine",
       "displayName": "Plodine",
-      "productCount": 78081,
+      "productCount": 78091,
       "storeCount": 154,
       "cities": [
         "Beli Manastir",
@@ -1912,7 +1918,7 @@
     {
       "code": "ribola",
       "displayName": "Ribola",
-      "productCount": 30317,
+      "productCount": 30321,
       "storeCount": 110,
       "cities": [
         "Brela",
@@ -1948,7 +1954,7 @@
     {
       "code": "robin",
       "displayName": "Robin",
-      "productCount": 31233,
+      "productCount": 31236,
       "storeCount": 59,
       "cities": [
         "Apatovec",
@@ -2013,7 +2019,7 @@
     {
       "code": "shell",
       "displayName": "Shell",
-      "productCount": 1831,
+      "productCount": 1830,
       "storeCount": 37,
       "cities": [
         "Buzin",
@@ -2055,7 +2061,7 @@
     {
       "code": "spar",
       "displayName": "Spar",
-      "productCount": 44822,
+      "productCount": 44894,
       "storeCount": 145,
       "cities": [
         "Bibinje",
@@ -2128,7 +2134,7 @@
     {
       "code": "stanic",
       "displayName": "Stanic",
-      "productCount": 2608,
+      "productCount": 2610,
       "storeCount": 31,
       "cities": [
         "Biograd na Moru",
@@ -2771,7 +2777,7 @@
     {
       "code": "tifon",
       "displayName": "Tifon",
-      "productCount": 2435,
+      "productCount": 2428,
       "storeCount": 54,
       "cities": [
         "Babina Greda",
@@ -3007,7 +3013,7 @@
     {
       "code": "tommy",
       "displayName": "Tommy",
-      "productCount": 25275,
+      "productCount": 25295,
       "storeCount": 248,
       "cities": [
         "Arbanija",
@@ -3146,7 +3152,7 @@
     {
       "code": "trgocentar",
       "displayName": "Trgocentar",
-      "productCount": 81574,
+      "productCount": 81594,
       "storeCount": 95,
       "cities": [
         "Bedekovčina",
@@ -3200,7 +3206,7 @@
     {
       "code": "trgovina-krk",
       "displayName": "Trgovina Krk",
-      "productCount": 54450,
+      "productCount": 54454,
       "storeCount": 755,
       "cities": [
         "Antunovac",
@@ -3428,8 +3434,8 @@
     {
       "code": "vrutak",
       "displayName": "Vrutak",
-      "productCount": 17148,
-      "storeCount": 8,
+      "productCount": 17181,
+      "storeCount": 9,
       "cities": [
         "Zagreb"
       ],
@@ -3438,7 +3444,7 @@
     {
       "code": "zabac",
       "displayName": "Zabac",
-      "productCount": 2485,
+      "productCount": 2563,
       "storeCount": 2,
       "cities": [
         "Velika Gorica",
